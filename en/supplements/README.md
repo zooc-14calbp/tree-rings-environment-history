@@ -17,3 +17,5 @@
 - [BG10_paleoclimatology_en_v1](BG10_paleoclimatology_en_v1.pdf)
 - [BG11_digital_imaging_en_v1](BG11_digital_imaging_en_v1.pdf)
 - [BG12_nuclear_carbon_en](BG12_nuclear_carbon_en.pdf)
+
+- [Why study North American fire history?](fire-history/fire_history_background.pdf)

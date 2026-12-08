@@ -17,3 +17,5 @@
 - [BG10_paleoclimatology_ja_v1](BG10_paleoclimatology_ja_v1.pdf)
 - [BG11_digital_imaging_ja_v1](BG11_digital_imaging_ja_v1.pdf)
 - [BG12_nuclear_carbon_ja](BG12_nuclear_carbon_ja.pdf)
+
+- [北米で火災履歴を調べる意義](fire-history/fire_history_background.pdf)
