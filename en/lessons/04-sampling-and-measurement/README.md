@@ -14,7 +14,6 @@ Playback 19:35. Allow approximately 17 additional minutes for paused activities.
 
 [Activity data](data/)
 [Earlier figure guide (slide numbers may differ)](L04_figure_guide_20261124.pdf)
+[Exercise B: rounded inputs for calculation](data/L04_B_rounded_input.csv)
 
 Original teaching materials are for noncommercial learning and education. Third-party materials retain their own conditions.
-
-[Exercise B: rounded inputs for calculation](data/L04_B_rounded_input.csv)

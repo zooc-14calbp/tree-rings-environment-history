@@ -2,9 +2,9 @@
 
 [Course outline](../../README.md)
 
-[Slide PDF](L08_en_20261208.pdf) · [MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.1/L08_en_20261208.mp4) · [MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.1/L08_en_20261208.mp3) · [Narration](L08_en_narration_20261208.md)
+[Slide PDF](L08_en_20261208.pdf) · [MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_en_20261208.mp4) · [MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_en_20261208.mp3) · [Narration](L08_en_narration_20261208.md)
 
-Playback 18:18. Allow approximately 16 additional minutes for paused activities.
+Playback 18:43. Allow approximately 16 additional minutes for paused activities.
 
 ## Pause for activities
 
@@ -15,6 +15,7 @@ Playback 18:18. Allow approximately 16 additional minutes for paused activities.
 
 The final 45-minute report is completed in class. Only the report is graded.
 
+[Report task and rubric](L08_assignment_45min_en_v4.pdf)
 [Report task and rubric](L08_assignment_45min_en_v4.pdf)
 [Current shared case and rubric](L08_assignment_45min_en_v4.pdf)
 [Activity data](data/)

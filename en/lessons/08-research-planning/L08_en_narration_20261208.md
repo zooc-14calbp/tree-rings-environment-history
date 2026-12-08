@@ -8,11 +8,11 @@ We integrate tree-ring evidence and discuss a shared building case. Review obser
 
 > https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/lessons/08-research-planning/README.md
 
-### Slide 2　Chapter 8: organize evidence first, then write
+### Slide 2　Chapter 8: 45 minutes to prepare, 45 minutes to write
 
-Sections 8.1 and 8.2 revisit evidence and methods; section 8.3 introduces the shared case and criteria. Section 8.4 is the final 45-minute report. Classroom practice prepares your reasoning; participation and practice performance are not assessed.
+Use the first 45 minutes to connect course learning to the report: approximately 20 minutes on observations, dates and interpretation, 5 minutes on questions and evidence, and 20 minutes on the common case, four prompts, rubric and answer structure. Adjust the first half to protect the final 45 minutes for writing and submission. Students may consult course materials and notes. Only the final report is graded; earlier participation and practice are not assessed.
 
-> https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/lessons/08-research-planning/README.md
+> https://github.com/zooc-14calbp/tree-rings-environment-history
 
 ### Slide 3　Connecting observations, dates, and interpretations
 
@@ -152,9 +152,11 @@ Preserve identifiers, original measurements, units and missing values. Track the
 
 Use bilingual terms to search papers and data. Connect Nabunken records, tree-ring databases and primary papers. Continue testing explanations against observed material. The materials provide an entry to research literature and actual specimens. Bilingual search terms help connect local questions with studies elsewhere. After reading an explanation, return to the material and ask which visible or measurable feature would help test it.
 
-### Slide 31　Final reflection
+### Slide 31　Before writing, return to the four prompts
 
-How do you distinguish a ring date from an event date?. Can you compare two explanations for one observation?. What new evidence could change your research conclusion?. Return to the opening question about why past dates and environments matter. What longer perspective can tree rings bring to a present question? Answer these three prompts and choose the part of your research plan that most needs further evidence.
+Return to the four prompts. Separate dates directly supported by A, B and C from unresolved event dates. Evaluate agreement with the later record of construction in 1750, including its uncertain scope. Compare at least two explanations by identifying supporting evidence and unresolved assumptions. State the defensible conclusion and specific further evidence that could change it. Refer to features of the supplied case rather than merely listing terminology. This remains the assigned common-case report, not a free-choice topic or research proposal.
+
+> https://github.com/zooc-14calbp/tree-rings-environment-history
 
 ### Slide 32　Tree rings, environment and historical questions
 

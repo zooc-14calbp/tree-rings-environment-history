@@ -2,13 +2,13 @@
 
 [日本語の授業一覧へ](../README.md)
 
-[最新の印刷冊子 v10](tree_rings_course_print_2up_ja_2026-12_v10.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページ2枚です。
+[最新の印刷冊子 v11](tree_rings_course_print_2up_ja_2026-12_v11.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページ2枚です。
 
 講義名・担当者・最新資料へのQRコード、共通事例レポートの課題とルーブリック、全8回の改訂スライドを収録しています。公式のレポート用紙は含みません。
 
-- [前半：案内・課題・第1〜4回](tree_rings_course_print_ja_2026-12_v10_part1.pdf)
-- [後半：第5〜8回](tree_rings_course_print_ja_2026-12_v10_part2.pdf)
+- [前半：案内・課題・第1〜4回](tree_rings_course_print_ja_2026-12_v11_part1.pdf)
+- [後半：第5〜8回](tree_rings_course_print_ja_2026-12_v11_part2.pdf)
 
-全体版と分割版は重複して印刷しないでください。旧v4は旧課題を含むため、現在の配布にはv10を使用してください。
+全体版と分割版は重複して印刷しないでください。旧v4は旧課題を含むため、現在の配布にはv11を使用してください。
 
 [第3章A3透明フィルム実習](../practice/crossdating-film/README.md)は別紙です。実寸で印刷してください。

@@ -14,7 +14,7 @@ The final task now uses one supplied three-timber case and four prompts, rather 
 
 ### 1　Dating and past environments
 
-[Slides](lessons/01-introduction/L01_en_20261208.pdf) · [Video, narration and activities](lessons/01-introduction/README.md) — 25:00
+[Slides](lessons/01-introduction/L01_en_20261208.pdf) · [Video, narration and activities](lessons/01-introduction/README.md) — 25:31
 
 ### 2　Tree growth, wood and rings
 
@@ -42,7 +42,7 @@ The final task now uses one supplied three-timber case and four prompts, rather 
 
 ### 8　Evidence synthesis and shared-case report
 
-[Slides](lessons/08-research-planning/L08_en_20261208.pdf) · [Video, narration and activities](lessons/08-research-planning/README.md) — 18:18
+[Slides](lessons/08-research-planning/L08_en_20261208.pdf) · [Video, narration and activities](lessons/08-research-planning/README.md) — 18:43
 
 ## Background materials and glossary
 

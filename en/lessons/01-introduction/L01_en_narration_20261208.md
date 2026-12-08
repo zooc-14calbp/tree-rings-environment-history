@@ -15,9 +15,11 @@ Here is the sequence for this chapter. We will cover how dates change the questi
 
 Do two finds from the same site belong to the same period? Compare age ranges, relative and numerical ages, and the relationship between a sample and an event. By the end, you should be able to explain what the available date ranges establish about the order of events.
 
-### Slide 4　An introduction with no advance preparation
+### Slide 4　An introductory course: begin without advance preparation
 
-We will start by asking what we gain by placing events on a timeline. Then we will choose dating methods for different materials and read annual records such as tree rings. The four-sample exercise will bring these ideas together. I will introduce each term and explain how to read the figures as we go.
+This is an introductory course for beginners. No advance preparation is required for Chapter 1; terminology and figure reading are introduced in class. Start with why dating matters and how to choose methods for samples. Chapters 2–4 connect wood cells, ring boundaries, crossdating, sampling and measurement. Chapters 5–7 examine archaeology, ecology and climate. Chapter 8 integrates evidence for the assigned common-case report. Focus on explaining what a record represents, when it formed and what conclusions it supports.
+
+> https://github.com/zooc-14calbp/tree-rings-environment-history
 
 ### Slide 5　Dates help us frame better questions
 
@@ -166,9 +168,11 @@ A D stands for anno Domini, and B C for before Christ. C E stands for Common Era
 
 The first example is one thousand plus or minus thirty B P, a conventional radiocarbon age referenced to nineteen fifty. Use a calibration curve to express it in calendar time. Cal B P also uses nineteen fifty as its reference. The ring year thirteen hundred C E is an example of a directly assigned calendar year. Always state which kind of age you are reporting.
 
-### Slide 35　Today’s questions, in your own words
+### Slide 35　Chapter 1 outcome: connect measurement and interpretation
 
-Choose methods for the sample and question. Different samples from one site can date different events. Separate dating from environmental interpretation. Establish when a record formed, then investigate what it records. State the conditions of an interpretation. Combine dates, context and independent evidence. Keep track of the evidence supporting the date, environmental interpretation and causal explanation. These are related but separate steps in the argument.
+Choose one of the four exercise samples and explain the event you want to date, the method and record available in the sample, and the checks needed to connect measurement to that event. Naming a method alone does not date the event. Consider context, surviving outer wood, movement or signal resetting as appropriate. This is ungraded learning reflection. Subsequent chapters examine cells, calendar assignment and measurement records in detail.
+
+> https://github.com/zooc-14calbp/tree-rings-environment-history
 
 ### Slide 36　After-class review with figures and sources
 

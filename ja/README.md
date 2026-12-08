@@ -14,7 +14,7 @@
 
 ### 1　年代測定と過去の環境
 
-[スライド](lessons/01-introduction/L01_ja_20261208.pdf) · [動画・原稿・演習](lessons/01-introduction/README.md) — 30:42
+[スライド](lessons/01-introduction/L01_ja_20261208.pdf) · [動画・原稿・演習](lessons/01-introduction/README.md) — 31:56
 
 ### 2　樹木の成長と木材・年輪の構造
 
@@ -42,7 +42,7 @@
 
 ### 8　証拠の統合と共通事例レポート
 
-[スライド](lessons/08-research-planning/L08_ja_20261208.pdf) · [動画・原稿・演習](lessons/08-research-planning/README.md) — 21:40
+[スライド](lessons/08-research-planning/L08_ja_20261208.pdf) · [動画・原稿・演習](lessons/08-research-planning/README.md) — 22:35
 
 ## 補助資料・用語集
 

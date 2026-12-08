@@ -1,5 +1,9 @@
 # 2026-12-08
 
+Updated Chapters 1 and 8, bilingual narration and videos, course overview and report pacing; Chapters 2–7 retain the preceding media. Print v11.
+
+# 2026-12-08
+
 Synced revised Chapters 2–7 in Japanese and English, including wood cells, exercises, archaeological interpretation, fire-history context and divergence. Updated audio/video, print v10 and fire-history supplement.
 
 # 2026-11-25
