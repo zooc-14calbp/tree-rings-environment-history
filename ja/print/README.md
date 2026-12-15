@@ -1,14 +1,14 @@
-# 印刷配布用資料（2026年12月8日版）
+# 印刷配布用資料（2026年12月15日版）
 
-[日本語の授業一覧へ](../README.md)
+[全体版 v13](tree_rings_course_print_2up_ja_2026-12_v13.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページに2枚です。
 
-[最新の印刷冊子 v11](tree_rings_course_print_2up_ja_2026-12_v11.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページ2枚です。
+- [前半・授業案内、最終レポートの課題と評価基準、第1〜4回](tree_rings_course_print_ja_2026-12_v13_part1.pdf)
+- [後半・第5〜8回](tree_rings_course_print_ja_2026-12_v13_part2.pdf)
 
-講義名・担当者・最新資料へのQRコード、共通事例レポートの課題とルーブリック、全8回の改訂スライドを収録しています。公式のレポート用紙は含みません。
+表紙の次に「最終レポート」、続いて「評価のルーブリック」があります。分割して配付する場合も、第8回に前半冊子を参照します。
 
-- [前半：案内・課題・第1〜4回](tree_rings_course_print_ja_2026-12_v11_part1.pdf)
-- [後半：第5〜8回](tree_rings_course_print_ja_2026-12_v11_part2.pdf)
+第8回の共通事例の比較表は冊子150ページ、評価の観点は151ページです。
 
-全体版と分割版は重複して印刷しないでください。旧v4は旧課題を含むため、現在の配布にはv11を使用してください。
+[第3回のA3透明フィルム実習](https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/practice/crossdating-film/README.md) は別紙です。実寸で印刷してください。
 
-[第3章A3透明フィルム実習](../practice/crossdating-film/README.md)は別紙です。実寸で印刷してください。
+[日本語の授業一覧](https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/README.md)

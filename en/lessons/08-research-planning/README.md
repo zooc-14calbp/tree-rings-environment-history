@@ -2,23 +2,21 @@
 
 [Course outline](../../README.md)
 
-[Slide PDF](L08_en_20261208.pdf) · [MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_en_20261208.mp4) · [MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_en_20261208.mp3) · [Narration](L08_en_narration_20261208.md)
-
-Playback 18:43. Allow approximately 16 additional minutes for paused activities.
-
-## Pause for activities
-
-- Slide 14: 8 min
-- Slide 25: 8 min
+[Slides](L08_en_20261215.pdf) · [Video MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_en_20261215.mp4) · [Audio MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_en_20261215.mp3) · [Narration](L08_en_narration_20261215.md)
 
 [Report task and rubric](L08_assignment_45min_en_v4.pdf)
 
-The final 45-minute report is completed in class. Only the report is graded.
+In the final 45 minutes of Chapter 8, answer four questions about three timbers and a construction record. You may consult class materials and notes. Only the final report is graded.
 
-[Report task and rubric](L08_assignment_45min_en_v4.pdf)
-[Report task and rubric](L08_assignment_45min_en_v4.pdf)
-[Current shared case and rubric](L08_assignment_45min_en_v4.pdf)
+Playback time is 18:36. Allow about 16 minutes for activities while the video is paused.
+
+## Activity start times
+
+- 6:39   Slide 14 (about 8 min)
+- 13:15   Slide 25 (about 8 min)
+
 [Activity data](data/)
+
 [Earlier figure guide (slide numbers may differ)](L08_figure_guide_20261124.pdf)
 
-Original teaching materials are for noncommercial learning and education. Third-party materials retain their own conditions.
+Original materials are for noncommercial learning and education. Third-party materials retain their own terms.

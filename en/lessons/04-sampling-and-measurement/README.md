@@ -2,18 +2,20 @@
 
 [Course outline](../../README.md)
 
-[Slide PDF](L04_en_20261208.pdf) · [MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.1/L04_en_20261208.mp4) · [MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.1/L04_en_20261208.mp3) · [Narration](L04_en_narration_20261208.md)
+[Slides](L04_en_20261215.pdf) · [Video MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L04_en_20261215.mp4) · [Audio MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L04_en_20261215.mp3) · [Narration](L04_en_narration_20261215.md)
 
-Playback 19:35. Allow approximately 17 additional minutes for paused activities.
+Playback time is 19:30. Allow about 17 minutes for activities while the video is paused.
 
-## Pause for activities
+## Activity start times
 
-- Slide 8: 4 min
-- Slide 15: 6 min
-- Slide 26: 7 min
+- 3:34   Slide 8 (about 4 min)
+- 8:16   Slide 15 (about 6 min)
+- 15:00   Slide 26 (about 7 min)
 
 [Activity data](data/)
+
 [Earlier figure guide (slide numbers may differ)](L04_figure_guide_20261124.pdf)
+
 [Exercise B: rounded inputs for calculation](data/L04_B_rounded_input.csv)
 
-Original teaching materials are for noncommercial learning and education. Third-party materials retain their own conditions.
+Original materials are for noncommercial learning and education. Third-party materials retain their own terms.

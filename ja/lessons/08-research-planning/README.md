@@ -2,26 +2,21 @@
 
 [授業一覧へ](../../README.md)
 
-[スライドPDF](L08_ja_20261208.pdf) · [MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_ja_20261208.mp4) · [MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.08.2/L08_ja_20261208.mp3) · [説明原稿](L08_ja_narration_20261208.md)
-
-動画 22:35。演習で一時停止する時間は計16分が目安で、再生時間とは別です。
-
-## 演習で一時停止する箇所
-
-- スライド 14: 8 min
-- スライド 25: 8 min
+[スライドPDF](L08_ja_20261215.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_ja_20261215.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_ja_20261215.mp3) · [説明原稿](L08_ja_narration_20261215.md)
 
 [レポート課題・資料・評価基準](L08_assignment_45min_ja_v4.pdf)
 
-最後のレポート作成45分は対面授業で確保します。成績はレポートのみで評価します。
+第8回の後半45分で、三部材と建立記録について四つの小問に答えます。授業資料とメモを参照できます。成績は最終レポートのみで評価します。
+
+動画の再生時間は22:28です。演習は一時停止して取り組みます。合計16分が目安です。
+
+## 演習の開始位置
+
+- 8:01　スライド14（目安8分）
+- 15:58　スライド25（目安8分）
 
 [演習データ](data/)
 
-本講義の自作教材は非営利の学習・教育目的に限り利用してください。第三者資料には原資料の条件が適用されます。
-
 [旧版の図版ガイド（番号は旧版）](L08_figure_guide_20261124.pdf)
 
-
-
-
-
+自作教材は非営利の学習・教育目的に限り利用できます。第三者の資料には各出典の利用条件が適用されます。

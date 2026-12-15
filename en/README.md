@@ -2,47 +2,47 @@
 
 [日本語](../ja/README.md) · [Language selection](../README.md)
 
-An introductory course in eight chapters. Chapter 1 requires no preparation. Videos support independent preparation and review alongside classroom teaching. Pause for activities when prompted; activity time is additional to playback. No long silent intervals have been inserted.
+An introductory course in eight classroom sessions. No preparation is required for the first class. Use the videos to review each class or prepare for the next one. Pause at the exercises and write down your reasoning before continuing.
 
-Updated 8 December 2026: all eight chapters have aligned slides, narration and videos.
+Updated 15 December 2026. All eight chapters have revised slides, video, audio and narration.
 
 [45-minute shared-case report: task, evidence and rubric](lessons/08-research-planning/L08_assignment_45min_en_v4.pdf)
 
-The final task now uses one supplied three-timber case and four prompts, rather than requiring an original research topic. No external search or new measurements are needed. Materials and notes are permitted. Assessment is based only on the final report.
+In the final 45 minutes of Chapter 8, answer four questions about three timbers and a construction record. You may consult class materials and notes. Only the final report is graded.
 
 ## Course outline
 
 ### 1　Dating and past environments
 
-[Slides](lessons/01-introduction/L01_en_20261208.pdf) · [Video, narration and activities](lessons/01-introduction/README.md) — 25:31
+[Slides](lessons/01-introduction/L01_en_20261215.pdf) · [Video, narration and activities](lessons/01-introduction/README.md) — 25:28
 
 ### 2　Tree growth, wood and rings
 
-[Slides](lessons/02-tree-growth-and-wood/L02_en_20261208.pdf) · [Video, narration and activities](lessons/02-tree-growth-and-wood/README.md) — 23:00
+[Slides](lessons/02-tree-growth-and-wood/L02_en_20261215.pdf) · [Video, narration and activities](lessons/02-tree-growth-and-wood/README.md) — 23:25
 
 ### 3　Crossdating principles
 
-[Slides](lessons/03-dendrochronology-principles/L03_en_20261208.pdf) · [Video, narration and activities](lessons/03-dendrochronology-principles/README.md) — 14:40
+[Slides](lessons/03-dendrochronology-principles/L03_en_20261215.pdf) · [Video, narration and activities](lessons/03-dendrochronology-principles/README.md) — 14:46
 
 ### 4　Sampling and measurement
 
-[Slides](lessons/04-sampling-and-measurement/L04_en_20261208.pdf) · [Video, narration and activities](lessons/04-sampling-and-measurement/README.md) — 19:35
+[Slides](lessons/04-sampling-and-measurement/L04_en_20261215.pdf) · [Video, narration and activities](lessons/04-sampling-and-measurement/README.md) — 19:30
 
 ### 5　Dendroarchaeology
 
-[Slides](lessons/05-dendroarchaeology/L05_en_20261208.pdf) · [Video, narration and activities](lessons/05-dendroarchaeology/README.md) — 15:15
+[Slides](lessons/05-dendroarchaeology/L05_en_20261215.pdf) · [Video, narration and activities](lessons/05-dendroarchaeology/README.md) — 15:15
 
 ### 6　Dendroecology
 
-[Slides](lessons/06-dendroecology/L06_en_20261208.pdf) · [Video, narration and activities](lessons/06-dendroecology/README.md) — 23:25
+[Slides](lessons/06-dendroecology/L06_en_20261215.pdf) · [Video, narration and activities](lessons/06-dendroecology/README.md) — 23:23
 
 ### 7　Dendroclimatology
 
-[Slides](lessons/07-dendroclimatology/L07_en_20261208.pdf) · [Video, narration and activities](lessons/07-dendroclimatology/README.md) — 30:55
+[Slides](lessons/07-dendroclimatology/L07_en_20261215.pdf) · [Video, narration and activities](lessons/07-dendroclimatology/README.md) — 30:31
 
 ### 8　Evidence synthesis and shared-case report
 
-[Slides](lessons/08-research-planning/L08_en_20261208.pdf) · [Video, narration and activities](lessons/08-research-planning/README.md) — 18:43
+[Slides](lessons/08-research-planning/L08_en_20261215.pdf) · [Video, narration and activities](lessons/08-research-planning/README.md) — 18:36
 
 ## Background materials and glossary
 
