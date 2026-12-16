@@ -2,18 +2,18 @@
 
 [授業一覧へ](../../README.md)
 
-[スライドPDF](L08_ja_20261215.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_ja_20261215.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L08_ja_20261215.mp3) · [説明原稿](L08_ja_narration_20261215.md)
+[スライドPDF](L08_ja_20261216.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L08_ja_20261216.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L08_ja_20261216.mp3) · [説明原稿](L08_ja_narration_20261216.md)
 
-[レポート課題・資料・評価基準](L08_assignment_45min_ja_v4.pdf)
+[レポート課題・資料・評価基準](L08_assignment_45min_ja_v5.pdf)
 
-第8回の後半45分で、三部材と建立記録について四つの小問に答えます。授業資料とメモを参照できます。成績は最終レポートのみで評価します。
+第8回の後半45分で、三部材と建立記録について四つの小問に答えます。授業資料とメモを参照できます。成績は授業中の学習状況とレポートの評点で評価します。100点満点の評価基準はレポートに適用します。
 
-動画の再生時間は22:28です。演習は一時停止して取り組みます。合計16分が目安です。
+動画の再生時間は23:07です。演習は一時停止して取り組みます。合計16分が目安です。
 
 ## 演習の開始位置
 
-- 8:01　スライド14（目安8分）
-- 15:58　スライド25（目安8分）
+- 8:06　スライド14（目安8分）
+- 16:04　スライド25（目安8分）
 
 [演習データ](data/)
 

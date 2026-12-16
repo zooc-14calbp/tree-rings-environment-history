@@ -1,3 +1,7 @@
+# 2026-12-16
+
+Updated wood anatomy, Tunguska evidence, the HadCRUT5 series and narrated examples. The course grade reflects in-class learning and the report score. Updated the Japanese print booklet to v14. Each language now has eight full videos and audio tracks with activity start times in the chapter guides.
+
 # 2026-12-15
 
 Revised illustrations, comparisons and guided narration in all eight chapters. Updated the Japanese print booklet to v13. Each language now has eight full videos and audio tracks with activity start times in the chapter guides.

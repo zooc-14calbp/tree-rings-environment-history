@@ -2,14 +2,16 @@
 
 [授業一覧へ](../../README.md)
 
-[スライドPDF](L03_ja_20261215.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L03_ja_20261215.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L03_ja_20261215.mp3) · [説明原稿](L03_ja_narration_20261215.md)
+[スライドPDF](L03_ja_20261216.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L03_ja_20261216.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L03_ja_20261216.mp3) · [説明原稿](L03_ja_narration_20261216.md)
 
-動画の再生時間は18:40です。演習は一時停止して取り組みます。合計16分が目安です。
+[A3透明フィルム実習の手順・印刷用PDF](../../practice/crossdating-film/README.md)
+
+動画の再生時間は19:03です。演習は一時停止して取り組みます。合計16分が目安です。
 
 ## 演習の開始位置
 
-- 8:38　スライド16（目安10分）
-- 11:25　スライド20（目安6分）
+- 8:51　スライド16（目安10分）
+- 11:38　スライド20（目安6分）
 
 [演習データ](data/)
 

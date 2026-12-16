@@ -2,15 +2,15 @@
 
 [授業一覧へ](../../README.md)
 
-[スライドPDF](L04_ja_20261215.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L04_ja_20261215.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.15.1/L04_ja_20261215.mp3) · [説明原稿](L04_ja_narration_20261215.md)
+[スライドPDF](L04_ja_20261216.pdf) · [動画 MP4](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L04_ja_20261216.mp4) · [音声 MP3](https://github.com/zooc-14calbp/tree-rings-environment-history/releases/download/v2026.12.16/L04_ja_20261216.mp3) · [説明原稿](L04_ja_narration_20261216.md)
 
-動画の再生時間は24:23です。演習は一時停止して取り組みます。合計17分が目安です。
+動画の再生時間は23:19です。演習は一時停止して取り組みます。合計17分が目安です。
 
 ## 演習の開始位置
 
-- 4:29　スライド8（目安4分）
-- 10:28　スライド15（目安6分）
-- 18:40　スライド26（目安7分）
+- 4:30　スライド8（目安4分）
+- 10:29　スライド15（目安6分）
+- 18:27　スライド26（目安7分）
 
 [演習データ](data/)
 

@@ -1,9 +1,9 @@
-# 印刷配布用資料（2026年12月15日版）
+# 印刷配布用資料（2026年12月16日版）
 
-[全体版 v13](tree_rings_course_print_2up_ja_2026-12_v13.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページに2枚です。
+[全体版 v14](tree_rings_course_print_2up_ja_2026-12_v14.pdf)（154ページ）。A4縦、両面・長辺綴じ。スライドは1ページに2枚です。
 
-- [前半・授業案内、最終レポートの課題と評価基準、第1〜4回](tree_rings_course_print_ja_2026-12_v13_part1.pdf)
-- [後半・第5〜8回](tree_rings_course_print_ja_2026-12_v13_part2.pdf)
+- [前半・授業案内、最終レポートの課題と評価基準、第1〜4回](tree_rings_course_print_ja_2026-12_v14_part1.pdf)
+- [後半・第5〜8回](tree_rings_course_print_ja_2026-12_v14_part2.pdf)
 
 表紙の次に「最終レポート」、続いて「評価のルーブリック」があります。分割して配付する場合も、第8回に前半冊子を参照します。
 
