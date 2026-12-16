@@ -1,5 +1,16 @@
 # 参考文献・データベース
 
+## 図版とデータの出典
+
+- [第3回　偽年輪を見分ける（図11）](https://doi.org/10.3389/fpls.2016.01170)
+- [第6回　ツングースカの倒木写真（1929年）](https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/)
+- [第6回　ツングースカと年輪の放射性炭素（図3）](https://doi.org/10.1017/S0033822200018245)
+- [第7回　世界の気温データ HadCRUT5](https://www.metoffice.gov.uk/hadobs/hadcrut5/data/HadCRUT.5.2.0.0/download.html)
+- [第7回　太平洋十年規模振動とサケ](https://evostc.state.ak.us/media/3147/84.pdf)
+
+## 分野別の参考資料
+
+
 - [年代測定の入門](https://humanorigins.si.edu/evidence/dating) — 相対年代・層序・各種測定法
 
 - [地質年代と放射年代](https://pubs.usgs.gov/gip/geotime/radiometric.html) — 放射壊変と岩石の年代
@@ -36,7 +47,7 @@
 
 - [Wood Handbook 第3章](https://research.fs.usda.gov/fpl/wood-handbook) — 第2回：木材組織・年輪構造
 
-- [欠損輪と偽年輪の実例](https://www.ltrr.arizona.edu/skeletonplot/ringanomalies.htm) — 第2回：木材組織・年輪構造
+- [不連続年輪と偽年輪の実例](https://www.ltrr.arizona.edu/skeletonplot/ringanomalies.htm) — 第2回：木材組織・年輪構造
 
 - [樹齢をどう測るか](https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-age-tree) — 第2回：木材組織・年輪構造
 
@@ -48,15 +59,15 @@
 
 - [照合で年代を割り当てる](https://www.ltrr.arizona.edu/skeletonplot/findingdates.htm) — 第3回：原理・クロスデーティング
 
-- [欠損輪・偽年輪の照合](https://www.ltrr.arizona.edu/skeletonplot/absentfalse.htm) — 第3回：原理・クロスデーティング
+- [不連続年輪・偽年輪の照合](https://www.ltrr.arizona.edu/skeletonplot/absentfalse.htm) — 第3回：原理・クロスデーティング
 
-- [試料調整・計測の設備](https://www.usgs.gov/labs/dendrchronology-lab/capabilities) — 第4回：採取・計測・標準化・年表
+- [試料調整・計測の設備](https://www.usgs.gov/labs/dendrchronology-lab/capabilities) — 第4回：採取・計測・標準化・年輪曲線
 
-- [年輪データと処理の説明](https://www.ncei.noaa.gov/pub/data/paleo/treering/treeinfo.pdf) — 第4回：採取・計測・標準化・年表
+- [年輪データと処理の説明](https://www.ncei.noaa.gov/pub/data/paleo/treering/treeinfo.pdf) — 第4回：採取・計測・標準化・年輪曲線
 
-- [dplR：標準化・年表作成](https://cran.r-project.org/web/packages/dplR/dplR.pdf) — 第4回：採取・計測・標準化・年表
+- [dplR：標準化・年輪曲線作成](https://cran.r-project.org/web/packages/dplR/dplR.pdf) — 第4回：採取・計測・標準化・年輪曲線
 
-- [画像の長さの較正](https://imagej.net/ij/docs/guide/146-30.html) — 第4回：採取・計測・標準化・年表
+- [画像の長さの較正](https://imagej.net/ij/docs/guide/146-30.html) — 第4回：採取・計測・標準化・年輪曲線
 
 - [年代解釈のガイド](https://historicengland.org.uk/images-books/publications/dendrochronology-guidelines/) — 第5回：年輪考古学
 
@@ -114,7 +125,7 @@
 
 - [統計学入門](https://openstax.org/details/books/introductory-statistics) — 補助教材BG03
 
-- [年表の共通信号とEPS](https://www.ltrr.arizona.edu/~ellisqm/outgoing/dendroecology2014/readings/Wigley%20et%20al.%201984_EPS.pdf) — 補助教材BG03
+- [年輪曲線の共通信号とEPS](https://www.ltrr.arizona.edu/~ellisqm/outgoing/dendroecology2014/readings/Wigley%20et%20al.%201984_EPS.pdf) — 補助教材BG03
 
 - [検定・区間推定の基礎](https://www.itl.nist.gov/div898/handbook/eda/section3/eda35.htm) — 補助教材BG03
 

@@ -82,11 +82,11 @@ Tissue transporting products of photosynthesis.
 
 ## tracheid
 
-A principal conducting and supporting cell of conifer wood.
+An elongated cell present in all conifers. It conducts water and supports the stem.
 
 ## vessel
 
-A water-conducting structure composed of vessel elements.
+A water-conducting structure composed of vessel elements. Conifers lack vessels, as do some hardwood species.
 
 ## ray
 
@@ -238,11 +238,11 @@ A cell involved in storage and metabolism, including living cells in wood.
 
 ## ring-porous wood
 
-Wood with large vessels concentrated near the start of a growth ring.
+Hardwood with large vessels concentrated near the start of a growth ring.
 
 ## diffuse-porous wood
 
-Wood with vessels more evenly distributed in size through a growth ring.
+Hardwood with vessels more evenly distributed in size through a growth ring.
 
 ## transverse section
 
@@ -319,3 +319,31 @@ Change in community composition and structure through time.
 ## biotic and abiotic factors
 
 Biological influences such as competition, and physical influences such as temperature and moisture.
+
+## ring number
+
+The position of a ring counted from a stated end of a sample. Equal numbers on different samples need not represent the same year.
+
+## outermost surviving ring
+
+The last ring preserved on the sample. When working has removed outer wood, this ring alone cannot establish the felling year.
+
+## traceability
+
+The ability to link specimen IDs, images, measurement paths, data and processing steps so others can check the result.
+
+## ensemble mean
+
+A mean across series at one time, such as the mean ring-width index of the trees represented in a given year.
+
+## time mean
+
+A mean over a stated interval within one time series.
+
+## regime shift
+
+A relatively abrupt transition to a persistent state with different statistical properties. One extreme year alone is insufficient evidence.
+
+## teleconnection
+
+A link between climate variations in distant regions, such as tropical Pacific sea surface temperatures and seasonal weather patterns in Japan.

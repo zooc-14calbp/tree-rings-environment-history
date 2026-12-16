@@ -1,6 +1,6 @@
 # Lesson 4  Calculate ring-width indices on paper
 
-For Exercise B on slide 24. About six minutes; no computer or CSV import is needed. These are synthetic values for practising the calculation, separate from the measured Nabunken data.
+For Exercise B on slides 26–27. Use the values below before rounding. Allow seven minutes. No computer or CSV import is needed. These are synthetic values for practising the calculation, separate from the measured Nabunken data.
 
 Each cell gives observed width / supplied growth-curve value, both in mm. Index = observed width divided by curve value. Curve fitting itself is not part of this exercise.
 

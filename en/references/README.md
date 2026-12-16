@@ -1,5 +1,16 @@
 # References and databases
 
+## Figures and data
+
+- [Chapter 3  Identifying a false ring (Fig. 11)](https://doi.org/10.3389/fpls.2016.01170)
+- [Chapter 6  Tunguska treefall photograph (1929)](https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/)
+- [Chapter 6  Tunguska and tree-ring radiocarbon (Fig. 3)](https://doi.org/10.1017/S0033822200018245)
+- [Chapter 7  HadCRUT5 global temperature data](https://www.metoffice.gov.uk/hadobs/hadcrut5/data/HadCRUT.5.2.0.0/download.html)
+- [Chapter 7  Pacific Decadal Oscillation and salmon](https://evostc.state.ak.us/media/3147/84.pdf)
+
+## Further reading
+
+
 - [Introduction to dating](https://humanorigins.si.edu/evidence/dating) — Relative dating, stratigraphy and dating methods
 
 - [Geologic and radiometric time](https://pubs.usgs.gov/gip/geotime/radiometric.html) — Radioactive decay and dating rocks

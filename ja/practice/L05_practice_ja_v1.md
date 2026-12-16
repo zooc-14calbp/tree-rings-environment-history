@@ -1,6 +1,6 @@
 # 第5回　資料IDから年代の根拠をたどる
 
-約8分。スライドの事例読解の一つに代えて使う。写真・表だけで解ける。ウェブ参照は復習時でよい。
+スライド28の補足。約8分。写真・表だけで解ける。ウェブ参照は復習時でよい。
 
 ![奈文研公開画像：29ho018。緑色の印は公開資料の計測位置。定規と注記を含む原画像全体を掲載。](assets/nara18_measurement.jpg)
 [Nara National Research Institute for Cultural Properties, 2024. CC BY 4.0.](https://doi.org/10.24484/sitereports.cultural_data.2044)

@@ -9,6 +9,6 @@
 
 第8回の共通事例の比較表は冊子150ページ、評価の観点は151ページです。
 
-[第3回のA3透明フィルム実習](https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/practice/crossdating-film/README.md) は別紙です。実寸で印刷してください。
+第3回の透明フィルムは担当教員が別途用意します。冊子と一緒に印刷する必要はありません。
 
-[日本語の授業一覧](https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/ja/README.md)
+[第3回の実習手順](../practice/crossdating-film/README.md) · [日本語の授業一覧](../README.md)

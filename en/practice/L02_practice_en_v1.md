@@ -1,6 +1,6 @@
 # Lesson 2  Compare real wood anatomy
 
-For slides 15–17. These are different specimens at different magnifications; do not compare cell sizes directly between panels.
+For slides 25–27 and 33. The diffuse-porous example here is Tilia. These are different specimens at different magnifications; do not compare cell sizes directly between panels.
 
 ![Scots pine (Pinus sylvestris). Full image width approximately 2.1 mm. Examine changes in tracheid lumina and walls.](assets/pine.jpg)
 [Taxelson, 2009. Public domain.](https://commons.wikimedia.org/wiki/File:Earlywood-latewood_PISY.jpg)
@@ -25,6 +25,6 @@ For slides 15–17. These are different specimens at different magnifications; d
 
 ## Interpretation
 
-Tracheid lumina and walls help identify conifer ring boundaries. Concentrated large earlywood vessels help in ring-porous wood. In diffuse-porous wood, also examine boundary cells and their arrangement. A discontinuous ring pinches out locally: check other radii and specimens. This image alone cannot establish the number of absent years.
+Tracheid lumina and walls help identify conifer ring boundaries. Concentrated large earlywood vessels help in ring-porous hardwoods. In diffuse-porous hardwoods, also examine boundary cells and their arrangement. A discontinuous ring pinches out locally: check other radii and specimens. This image alone cannot establish the number of absent years.
 
 Staining and lighting affect colour. A false ring is an intra-annual feature, distinct from a locally discontinuous ring. The existing reference link to Japanese birch (Betula maximowicziana) remains available.

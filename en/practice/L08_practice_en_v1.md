@@ -1,49 +1,72 @@
-> Chapter 8 now uses a shared case. [Current task](../lessons/08-research-planning/L08_assignment_45min_en_v4.pdf) supersedes older assignment conditions in this practice sheet.
+# Lesson 8  Three timbers and the record of 1210
 
-# Lesson 8  Develop one question in 45 minutes
+Allow eight minutes for this fictional exercise on slide 14. The report uses a different building and a record of construction in 1750.
 
-Write and submit in the final 45 minutes of the class. The final report is the sole basis of grading; classroom participation and learning behaviour are not graded.
+## Could all three timbers have been in use in 1210?
 
-## Scope
+| Timber | Last surviving ring | Bark |
+| --- | --- | --- |
+| A | 1187 | Absent |
+| B | 1199 | Present |
+| C | 1213 | Absent |
 
-Choose one case discussed in class, or a specific subject of your own. Write either a research proposal or a case review in about four paragraphs. New experiments, measurements or literature searches are not required.
+**Which timber can you rule out for 1210? Give one reason. For each remaining timber, decide whether you can date its use.**
 
-| Paragraph | Content |
-| --- | --- |
-| 1 | Define one question, subject, region and period. |
-| 2 | Explain which tree-ring evidence and methods address it. |
-| 3 | Discuss one alternative explanation and evidence for comparison. |
-| 4 | State the limits of the conclusion and what to check next. |
+## Check your reasoning against slide 15
 
-A practical guide is about 250–400 English words. This is not a minimum or a grading criterion. A shorter report can meet the criteria if its evidence and reasoning are sufficient. Use a short title that states your question in the task field of the supplied paper.
+C contains a ring formed in 1213. That ring did not yet exist in 1210, so the timber could not have been used in the building then.
 
-Course materials and notes are allowed; internet access is unnecessary. A reference such as “Lesson 5, slide 7” is sufficient to identify a course source. There is no required number of references or figures. Distinguish proposed work from completed measurements.
+A lacks bark. We do not know how many rings were lost beyond 1187. Bark survives on B, helping us narrow down felling. The length of storage before use remains unknown.
 
-## Suggested time allocation
+## What would you check next?
 
-Five minutes to choose a question and evidence; 30 minutes to write; ten minutes to check reasoning, alternatives, limits and identification details. Timing choices are not graded.
+If a repair introduced C, does its joint match a location named in a repair record? The original record might also refer to an earlier building. Check which structure and which part the document describes.
 
+## Report for submission  |  Final 45 minutes
+
+Use the shared case on the next page. The letters A, B and C now refer to different timbers with different dates.
+
+[Open the 1750 case, questions and marking rubric](https://github.com/zooc-14calbp/tree-rings-environment-history/blob/main/en/lessons/08-research-planning/L08_assignment_45min_en_v5.pdf)
 
 <!-- pagebreak -->
 
-# Lesson 8  A short example and the rubric
+# Final report: tree-ring dates and a building history
 
-This fictional building and its dates illustrate reasoning. This is not a required answer to copy; build your own question and evidence.
+Write by hand and submit during the final 45 minutes of Chapter 8. Materials and notes are permitted. No original topic, new measurements or external literature search is required. The course grade reflects your work in class and your report score.
 
-1. I ask how far timber can constrain a building date. In this fictional practice case, the last surviving ring of a beam is assigned to 1750, while a documentary record concerns 1758. Neither bark nor sapwood survives. Are the ring date and construction date interchangeable?
+## Shared fictional case
 
-2. I would first inspect support for the 1750 assignment: the securely dated reference, overlap, matching features and investigation of mismatches. The exercise provides no crossdating record, so 1750 is a stated assumption, not a result I have independently established.
+A later record states that a building was constructed in 1750. Whether it concerns the whole building, part of it or a predecessor is unknown. Assume these crossdated ring dates are secure.
 
-3. Lesson 5 explains why loss of the outer wood matters. The last surviving ring does not alone fix the felling year; later rings may have been removed. Even if the document concerns construction, it may not apply to this beam. Later repair or reuse of older timber are alternative explanations.
+| Member | Evidence |
+|---|---|
+| A: beam | Bark retained. Outermost ring 1748, growth completed. |
+| B: post | Last surviving ring 1702. No bark. An unused mortise is present. |
+| C: lower post | Last surviving ring 1775. No bark. A joint is present. |
 
-4. Neither felling nor original construction is established by these facts alone. I would examine the original document and the part of the building it describes, joints and working traces, and other timbers retaining their outer edges. Comparing their dates could help distinguish a single construction episode from repair or reuse. Source for the principle: Lesson 5, slides 5–8. The building and dates are fictional practice assumptions.
+## Task
 
-| Criterion (20 points each) | Where it appears in the example |
-| --- | --- |
-| Question and scope | 1: subject and distinction between dates |
-| Evidence and methods | 2: what must support the crossdate |
-| Comparison and logic | 3: loss of wood, repair, reuse and documentary context |
-| Evidence and referencing | 3–4: source location and separation of fictional assumptions |
-| Conclusion, limits and next steps | 4: limits and specific additional evidence |
+How should the 1750 construction record be assessed against the three timber dates? Address these four prompts in about four paragraphs. Numbered headings are welcome.
 
-Total: 100 points. Use 20, 15, 10 or 5 as attainment guides for each criterion; no relevant statement receives 0. Length or format alone does not determine a full score; judge the reasoning and evidence actually presented.
+1. Distinguish dates directly supported for A–C from dates that remain unresolved.
+2. Identify agreement with the 1750 record and evidence requiring reconsideration.
+3. Compare at least two explanations, such as repair, reuse, storage or different record scope, using the evidence.
+4. State a provisional conclusion and at least one specific additional source that could change it.
+
+## Writing support
+
+“The evidence directly establishes…”; “Compared with the record…”; “Two explanations are… and…; however…”; “At present…; next I would examine…”. Cite the case labels and relevant course chapter or section. No minimum number of external references applies.
+
+Plan 5 minutes, write 30 and review 10. About 250–400 English words is a guide, not a minimum. Page count and figures are not grading conditions. The task assesses justified inference, not an original topic or one predetermined story.
+
+## Rubric: five criteria, 20 points each
+
+| Criterion | Features of a 20-point response |
+|---|---|
+| Question and scope | Addresses the shared case and relates the record to specific members. |
+| Evidence and method | Correctly distinguishes outer rings, bark, felling and use without inventing lost rings. |
+| Comparison and logic | Compares at least two explanations against supporting and missing evidence. |
+| Evidence and sources | Makes references to A–C, the record and course materials traceable. |
+| Conclusion and limits | Bounds the conclusion and explains how specific further evidence would affect it. |
+
+For each criterion: 20 = accurate and sufficient; 15 = mostly appropriate with some omission; 10 = partial understanding with important confusion or omission; 5 = fragmentary and weakly connected to evidence; 0 = absent or not assessable. The 100 points apply to the report. Word count, pages, bibliography count and figures are not separate criteria.

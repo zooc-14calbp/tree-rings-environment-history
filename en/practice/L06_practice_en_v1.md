@@ -1,6 +1,6 @@
 # Lesson 6  Compare an earthquake hypothesis with other evidence
 
-For slide 28, about six minutes. This exercise summarises published research; it does not report new measurements.
+For slide 36. Allow five minutes. This exercise summarises published research; it does not report new measurements.
 
 | Evidence | What it contributes / limitation |
 | --- | --- |

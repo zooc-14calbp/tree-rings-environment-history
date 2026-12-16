@@ -1,6 +1,6 @@
 # Lesson 5  Trace evidence through a specimen ID
 
-About eight minutes, replacing one case-reading activity. Use the printed evidence below; web exploration can wait until revision.
+Follow-up to slide 28. Allow eight minutes. Use the printed evidence below; web exploration can wait until revision.
 
 ![Nabunken specimen 29ho018. Green marks are published measurement locations. The entire image, including ruler and annotations, is retained.](assets/nara18_measurement.jpg)
 [Nara National Research Institute for Cultural Properties, 2024. CC BY 4.0.](https://doi.org/10.24484/sitereports.cultural_data.2044)

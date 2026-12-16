@@ -1,6 +1,6 @@
 # Lesson 3  Make a skeleton plot from measurements
 
-About eight minutes, replacing the synthetic Exercise A on slides 14–16. These are the innermost 15 measured rings of well-frame boards A1 (29ho018) and C5 (29ho017), published by Nabunken. Equal ring indices do not imply equal calendar years.
+Optional revision after the A3 activity. Allow eight minutes. These are the innermost 15 measured rings of well-frame boards A1 (29ho018) and C5 (29ho017), published by Nabunken. Equal ring indices do not imply equal calendar years.
 
 | Ring index | 29ho018 (0.01 mm) | 29ho017 (0.01 mm) |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ In 29ho018, ring 7 (0.23 mm) is conspicuously narrow. Rings 14 and 15 (0.34 mm e
 
 A partial match in a short excerpt does not establish a calendar date. Examine the full series, images and a securely dated reference. The records describe separate boards, but do not establish that they came from separate trees. Separate files are not necessarily independent biological replicates.
 
-## Read the Yoshino specimen coverage (slide 25)
+## Read the Yoshino specimen coverage (see Lesson 4, slide 23)
 
 | Calendar year | Specimens present | Measured radii |
 | --- | --- | --- |

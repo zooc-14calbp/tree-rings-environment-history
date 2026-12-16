@@ -1,6 +1,6 @@
 # Lesson 1  Connecting tree rings and radiocarbon
 
-For slide 11 and Lesson 3, slide 13. A four-minute check; no preparation is required for Lesson 1.
+Follow-up to slides 13–14. A four-minute check; no preparation is required for Lesson 1.
 
 ## Two clocks, connected by known-age wood
 

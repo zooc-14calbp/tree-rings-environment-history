@@ -1,6 +1,6 @@
 # Lesson 7  Read the axes and legend in an original figure
 
-For slide 27. Use this enlargement in print. Ohyama et al. (2013), Figure 3(a), concerns March–May temperature in northeastern Asia.
+For slide 42. Allow five minutes. Use this enlargement in print. Ohyama et al. (2013), Figure 3(a), concerns March–May temperature in northeastern Asia.
 
 ![Panel (a), cropped from the original. Horizontal axis: calendar year. Both vertical axes use °C, but represent differently processed series and different scales.](assets/ohyama_fig3a.png)
 [Ohyama et al., 2013, Fig. 3(a). CC BY 3.0.](https://doi.org/10.5194/cp-9-261-2013)
